@@ -1,0 +1,8 @@
+services:
+  app:
+    image: ghcr.io/calnode/calnode:0.2.1
+    ports:
+      - "3000"
+    volumes:
+      - ./app-data:/data
+    restart: unless-stopped
